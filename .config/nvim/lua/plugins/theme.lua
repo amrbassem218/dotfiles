@@ -1,0 +1,1 @@
+/home/amrbassem218/.config/omarchy/current/theme/neovim.lua
